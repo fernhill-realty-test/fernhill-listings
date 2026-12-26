@@ -13,3 +13,9 @@ coverage/
 
 *.log
 .DS_Store
+
+# The listings, scrambled passwords and sessions. Never committed.
+data/
+
+# Written by Next.js.
+next-env.d.ts
