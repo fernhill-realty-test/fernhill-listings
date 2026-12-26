@@ -1,0 +1,15 @@
+# Packages and builds
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.tsbuildinfo
+
+# Secrets never go in git. .env.example lists the names only.
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
